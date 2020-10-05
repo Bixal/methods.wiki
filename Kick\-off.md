@@ -1,3 +1,7 @@
+---
+title: Kick-off
+---
+
 ## Agenda
 See [Project Kick-off play](https://www.atlassian.com/team-playbook/plays/project-kick-off) from Atlassian.
 - Vision statement
