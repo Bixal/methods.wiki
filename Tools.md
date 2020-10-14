@@ -38,6 +38,7 @@ This list may not include every single tool, but probably covers about 90% of wh
 ## Criteria for evaluating whether to move tool from "exploring" to "active use"
 
 - What problem does this tool solve for you that other tools in active use don't?
+- How does this tool either overlap or conflict with any other tools, or parts of tools, in our current tool set?
 - What specific features do you find valuable?
 - Would it be used across all/most method groups or some?
 - What capability is there for exporting data we create with this tool?
