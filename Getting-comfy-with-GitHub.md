@@ -1,4 +1,4 @@
-The goal here is to provide quick (less than 5-minute) instructional videos for how to do things that we'll need to do in GitHub.
+The goal here is to provide quick (less than 5-minute ideally) instructional videos for how to do things that we'll need to do in GitHub.
 
 These videos are creating using Microsoft Teams and should be accessible by anyone at Bixal.
 
