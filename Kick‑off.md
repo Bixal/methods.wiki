@@ -1,3 +1,5 @@
+[Kick-off Freehand](https://bixal.invisionapp.com/freehand/Kick-off-VBfScC6r5)
+
 ## Agenda
 See [Project Kick-off play](https://www.atlassian.com/team-playbook/plays/project-kick-off) from Atlassian.
 - Vision statement
