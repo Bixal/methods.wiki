@@ -12,7 +12,7 @@ These videos are creating using Microsoft Teams and should be accessible by anyo
     - Editing an existing page
     - Using markdown
     - Viewing page revisions
-- [Editing a page](https://web.microsoftstream.com/video/4e5a4c27-0e29-4fcb-a9b9-c2bc80b68d4d) (7:26)
+- [Editing a page](https://web.microsoftstream.com/video/4e5a4c27-0e29-4fcb-a9b9-c2bc80b68d4d) (7:27)
     - Creating an alternate version (new branch)
     - Saving changes (making a commit with comments)
 - [Starting a pull request](https://web.microsoftstream.com/video/e92e8457-7bb5-4dfe-bd36-b446caf7c40a) (6:02)
