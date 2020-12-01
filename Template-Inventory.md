@@ -16,3 +16,13 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 
 
 ## External templates (external resources like websites or documents)
+### Awareness
+**Design Hypothesis**
+* Reference: [Article from Smashing Magazine](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/) on using design hypotheses in Lean UX
+**Comparative Analysis**
+* Example: [18F Example of Comparative Analysis](https://github.com/18F/web-design-standards/wiki/Comparative-Analysis)
+### Observation
+### Interpretation
+### Exploration
+### Validation
+### Fundamentals
