@@ -59,6 +59,11 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: [“10 Usability Heuristics for User Interface Design”](http://www.nngroup.com/articles/ten-usability-heuristics/) by Jakob Nielsen
 * Resource: [“How to Conduct a Heuristic Evaluation”](http://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/) by Jakob Nielsen 
     
+**Task Flow Analysis**
+* Resource: [“Task Analysis: The Key UX Design Step Everyone Skips”](http://searchenginewatch.com/sew/how-to/2336547/task-analysis-the-key-ux-design-step-everyone-skips) by Larry Marine.
+* Resource: [Tool: Task Analysis](http://www.usability.gov/how-to-and-tools/methods/task-analysis.html) from Usability.gov  
+    
+
 
 
 ### Interpretation
