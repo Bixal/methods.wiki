@@ -3,7 +3,11 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 ## Internal templates (documents or pages within site)
 
 ### Awareness
+**Stakeholder and User Interviews**
+* Resource: [Interview Checklist](https://bixal.github.io/methods/interview-checklist/)
+
 ### Observation
+
 ### Interpretation
 ### Exploration
 ### Validation
@@ -18,28 +22,45 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 ## External templates (external resources like websites or documents)
 ### Awareness
 **Design Hypothesis**
-* Reference: [Article from Smashing Magazine](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/) on using design hypotheses in Lean UX
+* Resource: [Article from Smashing Magazine](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/) on using design hypotheses in Lean UX
 
 **Comparative Analysis**
 * 18F Example: [Comparative Analysis](https://github.com/18F/web-design-standards/wiki/Comparative-Analysis)
 
 **Content Audit**
 * 18F Example: [“Content debt: What it is, where to find it, and how to prevent it in the first place” ](https://18f.gsa.gov/2016/05/19/content-debt-what-it-is-where-to-find-it-and-how-to-prevent-it-in-the-first-place/) by Melody Kramer
-* Reference: [“How to Conduct a Content Audit”](http://uxmastery.com/how-to-conduct-a-content-audit/) from UX Mastery
-* Reference: [“Auditing Big Sites Doesn’t Have to Be Taxing”](http://blog.braintraffic.com/2012/04/auditing-big-sites-doesn%E2%80%99t-have-to-be-taxing/) by Christine Anameier
-* Reference: [“Content Inventory”](https://www.usability.gov/how-to-and-tools/methods/content-inventory.html) from usability.gov    
+* Resource: [“How to Conduct a Content Audit”](http://uxmastery.com/how-to-conduct-a-content-audit/) from UX Mastery
+* Resource: [“Auditing Big Sites Doesn’t Have to Be Taxing”](http://blog.braintraffic.com/2012/04/auditing-big-sites-doesn%E2%80%99t-have-to-be-taxing/) by Christine Anameier
+* Resource: [“Content Inventory”](https://www.usability.gov/how-to-and-tools/methods/content-inventory.html) from usability.gov    
 
 **Hopes and Fears**
 * 18F Example: [Three small steps you can take to reboot agile in your organization](https://18f.gsa.gov/2016/10/25/three-small-steps-you-can-take-to-reboot-agile-in-your-organization/)  
-* Reference: [Step-by-step with images](https://www.ibm.com/design/thinking/page/toolkit/activity/hopes-and-fears) from ibm.com
-* Reference: [Video tutorial](https://www.freshtilledsoil.com/design-sprint-shorts-episode-6-hopes-and-fears/) from freshtilledsoil.com
-* Reference: [Detailed instructions](https://www.iamnotmypixels.com/design-sprints-hopes-and-fears/) from iamnotmypixels.com
+* Resource: [Step-by-step with images](https://www.ibm.com/design/thinking/page/toolkit/activity/hopes-and-fears) from ibm.com
+* Resource: [Video tutorial](https://www.freshtilledsoil.com/design-sprint-shorts-episode-6-hopes-and-fears/) from freshtilledsoil.com
+* Resource: [Detailed instructions](https://www.iamnotmypixels.com/design-sprints-hopes-and-fears/) from iamnotmypixels.com
     
-    
-    
+**Stakeholder and User Interviews**
+* 18F Resource: [“Tips for capturing the best data from user interviews”](https://18f.gsa.gov/2016/02/09/tips-for-capturing-the-best-data-from-user-interviews/) by Ryan Sibley
+* 18F Resource: [“Build empathy with stakeholder interviews, part 1: Preparation”](https://18f.gsa.gov/2016/06/20/build-empathy-with-stakeholder-interviews-part-1-preparation/) by Andrew Maier
+* 18F Resource: [“Build empathy with stakeholder interviews, part 2: Conversation”](https://18f.gsa.gov/2016/07/22/building-empathy-with-stakeholder-interviews-part-2-conversation/) by Andrew Maier
    
 
 ### Observation
+**Card Sorting**
+* 18F Example: [Research plan including card sorting from 18F’s C2 project](https://github.com/18F/C2/wiki/Sprint-5:-Interaction-model-June-2016)
+
+**Cognitive Walkthrough**
+* Resource: [An explanation of cognitive walkthroughs and how to conduct one](http://www.usabilitybok.org/cognitive-walkthrough) from The Usability Body of Knowledge, a product of the User Experience Professionals’ Association.
+
+**Contextual Inquiry**
+* Resource: [Observational research: 5 Tips for Improving Your Approach](https://hodigital.blog.gov.uk/2019/01/18/observational-research-5-tips-for-improving-your-approach%e2%80%af%e2%80%af/)
+
+**Heuristic Evaluation**
+* Resource: [“10 Usability Heuristics for User Interface Design”](http://www.nngroup.com/articles/ten-usability-heuristics/) by Jakob Nielsen
+* Resource: [“How to Conduct a Heuristic Evaluation”](http://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/) by Jakob Nielsen 
+    
+
+
 ### Interpretation
 ### Exploration
 ### Validation
