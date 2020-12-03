@@ -1,0 +1,39 @@
+# Usability Test Plan
+
+## Goal
+Validate first pass of method.
+
+## Questions
+- Can they complete the method?
+- Do they see value/use for this method?
+
+## Participants
+At least 5 UX Team members.
+
+## Checklist
+* Introduce yourself and any observers.
+* Ask for permission to record.
+* Start the recording.
+* Repeat everyone’s names and consent for the recording.
+* Ask for consent to take photos.
+* Explain expectations:
+  * This is not a test of you, only a test of some ideas.
+  * There are no wrong answers.
+  * Think out loud as you go through the activity.
+  * We’re looking for all feedback, both positive and negative.
+* Ask if the participant has any questions before you begin.
+
+## Scenario
+You're just getting started a new project for the Department of Education, and you've been asked to identify some "low hanging fruit."
+
+### Task
+1. Go to this page and review the method. (add link)
+1. Run the method on this page: https://www.ed.gov/
+1. If you haven't already, run the audit on a couple additional pages on the site.
+
+### Questions
+1. What are your initials thoughts on the output of this audit?
+1. Are there any issues identified that you would feel comfortable providing remediation guidance on?
+1. How would you communicate the results of this activity to the project team?
+1. What other next steps would you take?
+1. How might you use this method on current or future projects?
