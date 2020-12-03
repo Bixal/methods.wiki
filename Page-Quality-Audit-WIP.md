@@ -37,3 +37,9 @@ You're just getting started a new project for the Department of Education, and y
 1. How would you communicate the results of this activity to the project team?
 1. What other next steps would you take?
 1. How might you use this method on current or future projects?
+
+## Conclusion
+* Let participant know the activity is complete.
+* Ask if they have any questions or other comments they want to share about any part of the activity. 
+* Thank them for their participation.
+* Stop recording.
