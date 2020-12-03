@@ -1,6 +1,3 @@
-
-# Page quality audit
-
 ## What
 An automated assessment of factors that determine page quality, including performance, accessibility, search engine optimization, and coding best practices.
 
