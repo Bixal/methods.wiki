@@ -27,12 +27,12 @@ At least 5 UX Team members.
 You're just getting started a new project for the Department of Education, and you've been asked to identify some "low hanging fruit."
 
 ### Task
-1. Go to this page and review the method. (add link)
+1. Go to this page and review the method. (https://github.com/Bixal/methods/wiki/Page-Quality-Audit-(Draft))
 1. Run the method on this page: https://www.ed.gov/
 1. If you haven't already, run the audit on a couple additional pages on the site.
 
 ### Questions
-1. What are your initials thoughts on the output of this audit?
+1. What are your initial thoughts on the output of this audit?
 1. Are there any issues identified that you would feel comfortable providing remediation guidance on?
 1. How would you communicate the results of this activity to the project team?
 1. What other next steps would you take?
