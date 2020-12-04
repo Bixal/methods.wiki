@@ -15,6 +15,7 @@ This list may not include every single tool, but probably covers about 90% of wh
 - Optimal Workshop
 - TryMyUI
 - Google Analytics
+- Flowmapp (personas, user flows, site maps, journey maps)
 
 ### Tools we use to summarize and communicate
 - Teams (chat, wiki, meetings, videos)
@@ -27,7 +28,6 @@ This list may not include every single tool, but probably covers about 90% of wh
 ## Exploring
 
 ### Tools we're trying out
-- Flowmapp (personas, user flows, site maps, journey maps)
 - GatherContent (content workflow)
 - Optimal Workshop Reframer (qualtitative data analysis)
 - Coggle (flows and diagrams)
