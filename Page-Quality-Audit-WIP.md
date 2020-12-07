@@ -43,3 +43,13 @@ You're just getting started a new project for the Department of Education, and y
 * Ask if they have any questions or other comments they want to share about any part of the activity. 
 * Thank them for their participation.
 * Stop recording.
+
+# Findings
+## First couple tests
+* Connection of results to user experience (or at least UX role) not immediately clear.
+* Value of using throughout project lifecycle not immediately clear.
+* High-level steps getting a bit lost in the details.
+* Order of steps around sharing, estimating confusing.
+* Language around saving report confusing.
+* Might need guidance on how to interpret scores.
+* Could emphaisize value of "whole-team" activity.
