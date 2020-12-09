@@ -1,8 +1,8 @@
 ## What
-An automated assessment of factors that determine web page quality, including performance, accessibility, search engine optimization, and coding best practices.
+An automated assessment report of factors that determine web page quality, including performance, accessibility, search engine optimization, and coding best practices.
 
 ## Why
-To quickly identify issues that impact the user experience of a website so improvements can be prioritized and addressed.
+To quickly identify issues that impact the user experience of a website so improvements can be prioritized and addressed before doing more in-depth research.
 
 ## How to do it
 
