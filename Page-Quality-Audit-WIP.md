@@ -53,3 +53,11 @@ You're just getting started a new project for the Department of Education, and y
 * Language around saving report confusing.
 * Might need guidance on how to interpret scores.
 * Could emphaisize value of "whole-team" activity.
+
+## Second test
+Changed the format of the How instructions to have clearer high-level steps with some sub-steps or tips for each one. Also tweaked the Why and What language slightly.
+
+* High-level steps seemed to be easier to follow.
+* Lots of talk about Excel and wanting to export the data.
+* Seemed to understand next steps better and need to bring in team.
+* Still looking for more context about "when" to use this in a project and how to convey the value/purpose to the team. ("If I were to go to sprint planning and say I need to do this, I need to have reasons why this is good use of time.")
