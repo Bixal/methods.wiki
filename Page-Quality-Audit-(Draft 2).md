@@ -15,7 +15,7 @@ To quickly identify issues that impact the user experience of a website so impro
     - If you log in with a Google account, Measure will save each audit so you can track changes to a page over time.
 3. Work with your team to prioritize fixes.
     - Each of the problems identified impacts the overall user experience. Facilitate discussion among the team about which issues to prioritize based on the effort required and impact achieved.
-3. Audit additional pages as needed.
+4. Audit additional pages as needed.
     - In addition to the homepage, try a few other template pages, like section landing pages or article pages. Page quality will vary based on content, but by focusing on a few key templates, you can quickly get a sense of issues occurring across the site.
 
 ## Additional resources  
