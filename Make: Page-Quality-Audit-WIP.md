@@ -61,6 +61,7 @@ Changed the format of the How instructions to have clearer high-level steps with
 * Lots of talk about Excel and wanting to export the data.
 * Seemed to understand next steps better and need to bring in team.
 * Still looking for more context about "when" to use this in a project and how to convey the value/purpose to the team. ("If I were to go to sprint planning and say I need to do this, I need to have reasons why this is good use of time.")
+* Uncertainty about how long audit is taking to run.
 
 # Raw Notes
 ## P1
