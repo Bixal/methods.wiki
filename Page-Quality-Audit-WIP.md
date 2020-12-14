@@ -54,7 +54,7 @@ You're just getting started a new project for the Department of Education, and y
 * Might need guidance on how to interpret scores.
 * Could emphaisize value of "whole-team" activity.
 
-## Second test
+## Second round
 Changed the format of the How instructions to have clearer high-level steps with some sub-steps or tips for each one. Also tweaked the Why and What language slightly.
 
 * High-level steps seemed to be easier to follow.
@@ -62,6 +62,14 @@ Changed the format of the How instructions to have clearer high-level steps with
 * Seemed to understand next steps better and need to bring in team.
 * Still looking for more context about "when" to use this in a project and how to convey the value/purpose to the team. ("If I were to go to sprint planning and say I need to do this, I need to have reasons why this is good use of time.")
 * Uncertainty about how long audit is taking to run.
+
+## Third round
+Tested as live page in context of the current site (on the staging repo).
+
+New findings:
+* The View Report feature is actually very important for seeing the details of the issues with the page (as opposed to just the general guidance on what those issues mean you see on the first page). This is not clear and the link is pretty understated.
+* The hierarchical approach to instructions seemed to help. (Participant scanned number instructions, though not sub-points, before diving in.)
+* Participant seemed to see value of using tool at different points in the project.
 
 # Raw Notes
 ## P1
@@ -223,3 +231,62 @@ post-convo
 - how can I get this data and touch it
 - maybe one or two at the top about the context
 - if i were to go to sprint planning and say this, need to have reasons why this is good use of time
+
+## P4
+
+- awareness makes sense for low hanging fruit
+- common early on
+- reminds me of lighthouse you told me about, gives specs and report
+    - haven’t one anything with it since then
+- on specific project: misunderstanding about needing work for devs
+- tool you can use for free
+- read value props
+- this uses lighthouse
+- instead of chrome, more of an accessible dashboard
+    - more user friendly, less dev speak
+- good colors scale, bad, ok, good
+- maybe I need to sign in
+- cause this is taking a long time,
+- looking for something to make it go faster
+- initial impressions
+    - AX, because of RL, become more of skeptic on AX scans
+    - RL scores really high, hueristic eval with James, lots of things not AX
+    - other things to keep in mind, manually checks
+    - this is a starting point
+    - something I need to do going forward, solid foundational knowledge on other guidelines
+- performance? what does it mean?
+    - 404 errors
+    - load time slow
+    - is the server malfunctioning
+- comfortable?
+    - the buttons, content related (simple change)
+    - guide instead of what the issues are
+    - inspect? all components?
+    - ask dev to go through all the buttons
+    - unused CSS reminds of USWDS, moving to more tokenized site
+    - that’s not really low-hanging fruit, not immediate return
+- for response time, ask BE dev
+- low res images: something harmless to improve
+- next steps:
+    - go back to how to
+    - reading high-level instructions 
+    - in Miro board, screens and annotations, visual way to comm. these problems
+    - but these are more technical, producing report, summary, demoing it almost
+    - I am proposing that FE, BE handle this, are we all in agreement? off base? PM go forth and assign people things
+- short-term applications you see for this?
+    - only project is AL
+    - RL already not doing quick fixes (want to do over whole thing)
+    - specific project: doesn’t have any devs on that project, probably not, team extrememly siloed
+    - don’t have any input into what devs are working on, not what I’m focused on
+    - more open-minded client
+    - change averse, start small
+- how else might you use this?
+    - post-launch of re-designed website
+    - different layout, content, different IA
+    - serve as “launched new thing, check if things are being met”
+    - would have been great to do when intranet just launched
+- only just noticed URL for view report: should be bigger call to action
+    - assuming large
+    - bring in dev to help me tranlsate a lot of this stuff
+    - would look through if I was trying to make recommendations
+- methods around transitioning a USWDS site, maturity model
