@@ -14,6 +14,28 @@ Observation
 * Heuristic evaluation
 
 Interpretation
+* Affinity Diagramming
+* Journey mapping
+* Personal
+* Site mapping
+* User scenarios
+* User flow diagramming
+
 Exploration
+* Design pattern library
+* Design studio
+* Prototyping
+* Storyboarding
+* Wireframing
+
 Validation
+* Dot voting
+* Usability testing
+* Visual preference testing
+
 Fundamentals
+* Findings
+* Incentives
+* Planning
+* Privacy
+* Recruiting
