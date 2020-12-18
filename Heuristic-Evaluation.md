@@ -16,6 +16,7 @@ To quickly identify common design problems that make websites hard to use withou
 * Provide clear instructions for use of the system (visible or easily retrievable)?
 * Follow accessibility best practices to ensure all people can use the service.
 * Display error messages should be expressed in plain language (no codes) so that it precisely indicates the problem, and constructively suggest a solution?
+* Have forgiveness and have an interface that will allow the user to make actions recoverable?
 
 
 
