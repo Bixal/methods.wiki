@@ -1,11 +1,11 @@
 ## What
-A quick way to find common, large usability problems on a website, using these basic Heuristic guidelines.
+Heuristic Evaluation is a quick way to find common and overarching usability problems of a website compared against key design principles. Heuristic Evaluation is also used to identify opportunities for improvement.
 
 ## Why
-To quickly identify common design problems that make websites hard to use without conducting more involved user research.
+Having the empirical rules of thumb, best practices, standards and rules that have been tested or observed over a period of time provide valuable feedback in a typically shorter amount of time (versus user research).
 
 ## How
-### Does the site...?
+### As you review the site, ask yourself, "Self? Does the site...?"
 
 * Use a simple and flexible design style guide for the service?
 * Have a consistent use of a design style guide?
