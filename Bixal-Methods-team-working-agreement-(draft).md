@@ -6,22 +6,10 @@ Sections:
 - Meetings
 - Communication
 - Time
-- User research (or more complete Definition of Done)
+- Definition of Done
 - Feedback
-    - Issues
-    - Ideas
-    - Discussions
-- Planning, committing, and tracking
-    - Shaping
-    - Grouping and sizing
-        - Learn
-        - Make
-        - Tech
-        - Large
-        - Small 
-    - Committing
-    - Doing
-- Development & Deployment
+- Project Management
+- Deployment
 - Iterating on the agreement
 
 # Process
@@ -31,12 +19,12 @@ Sections:
 # Team members
 - People actively working on the project may rotate each cycle.
 - Active team members should be able to commit to participating during a full cycle.
-- Everyone is welcome to provide input and feedback at any time through various channels.
+- Everyone is welcome to provide input and [feedback](#feedback) at any time.
 
 # Meetings
 - Most work is done asynchronously, without meetings.
 - During the two-week break between cycles, there are two dedicated meetings:
-    - Cycle retrospective: to discuss what worked well, what didn't, and what changes we might want to make moving foward.
+    - Cycle retrospective: to discuss what worked well, what didn't, and what changes to try moving foward.
     - Cycle planning: deciding on shaped work to commit to in the next cycle.
 - Other synchronous communication can happen throughout the cycle as needed.
 
@@ -49,16 +37,63 @@ Sections:
 - Document sharing and archiving: [Teams Files](https://teams.microsoft.com/_#/files/General?groupId=7e14dfc1-efbb-4e24-b2b3-404aff013b03&threadId=19%3Af72f4f0d5d8844b198d7f9bc2c6abf53%40thread.tacv2&ctx=channel&context=General&rootfolder=%252Fsites%252FMethods%252FShared%2520Documents%252FGeneral)
 - Collaboration: Miro (or other tools as needed)
 - Releases: [GitHub Releases](https://github.com/Bixal/methods/releases)
- > If we keep the Issue Log very lean, there may be some overlapping functionality between Milestones and Projects. We can discuss.
 
 # Time
 - Client work takes priority, but team members should be able to spend about 10% of a work week on this project.
 - Billing for this project is captured under: `BIXAL.DESIGN TEAM`, `4. Corporate Design Projects (other than branding)`
 
 # Definition of Done
-> Maybe break this out into an issue template and reference it there.
+- Includes all user-facing content.
+- Includes additional front matter content as needed.
+- Considers input from members of the UX team.
+- Includes consideration for specific tools and templates.
+- Includes consideration for how to conduct with widely available tools.
+- Follows [plain language guidelines](https://accessibility.digital.gov/content-design/plain-language/), including checking against the [plainlanguage.gov list for web](https://www.plainlanguage.gov/resources/checklists/web-checklist/).
+- Passes all Lighthouse tests with score of 90 or higher.
 
-- Passing all Lighthouse tests with score of 90 or higher.
+> Maybe incorporate this out into an issue template.
+
+# Feedback
+- If you find a bug, enter it as an [Issue](https://github.com/Bixal/methods/issues).
+- If you have an idea for new content or features, either contribute to or start a [Discussion](https://github.com/Bixal/methods/discussions).
+- If you have questions, start a discussion in the [Q&A category](https://github.com/Bixal/methods/discussions/categories/q-a).
+
+# Project Management
+
+## Shaping
+Before we commit to doing work during a cycle, it must be *shaped.* That means the *problem discovery* and *problem validation* has already happened. See [Shaping work](https://github.com/Bixal/methods/wiki/Shaping-work) in the wiki for more details.
+
+## Labeling
+Work is grouped into 3 categories:
+- Learn: Discovery and validation activities
+- Make: Content implementation activities
+- Tech: Technical implementation activities
+
+Issues are sized as either `small` or `large`.
+
+Each issue added to a cycle is labeled with a combination of a category and a size, for example, `make large`.
+
+## Committing
+Committing is the process of deciding what shaped and labeled work is added to the cycle.
+
+All work committed to should have a reasonably probability of being completed during the cycle.
+
+Labeled issues are added to a cycle [milestone](https://github.com/Bixal/methods/milestones). All other issues are closed, so each cycle starts with an empty Issue list.
+
+All issues will be assigned to a team member.
+
+## Doing
+During the cycle, work will be tracked on a [project board](https://github.com/Bixal/methods/projects).
+
+Team members should keep their assigned issues up-to-date by adding comments and links to latest work, and updating the status on the project board.
+
+All work must be reviewed by another team member before being moved to Done.
+
+## Deployment
+Depending on the nature of the issue, some issues may be deployed immediately. Others may be held and packaged into a release.
+
+## Iterating on this working agreement
+This agreement will be reviewed between each cycle for potential revisions and enhancements.
 
 ---
 # Previous content 👇
