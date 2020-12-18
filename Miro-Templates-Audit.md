@@ -1,4 +1,4 @@
-Awareness
+## Awareness
 * Comparative Analysis
 * Content audit
 * Design hypothesis
@@ -7,15 +7,13 @@ Awareness
 * Stakeholder Interviews
 * User Interviews
 * * Questions board framework/template: https://miro.com/miroverse/category/meetings/the-question-board/?social=copy-link
-
-Observation
+## Observation
 * Card sorting
 * Tree testing
 * Cognitive walkthrough
 * Contextual inquiry
 * Heuristic evaluation
-
-Interpretation
+## Interpretation
 * Affinity Diagramming: 
 * * https://miro.com/templates/affinity-diagram/
 * * https://miro.com/miroverse/category/ideation-and-brainstorming/intro-to-affinity-mapping/?social=copy-link
@@ -27,31 +25,27 @@ Interpretation
 * Personas: 
 * * https://miro.com/templates/personas/
 * * https://miro.com/miroverse/category/strategy-and-planning/personas/?social=copy-link
-
 * Site mapping
 * User scenarios
 * User flow diagramming: 
 * * https://miro.com/templates/flowchart/
 * * https://miro.com/miroverse/category/research-and-design/user-task-canvas/?social=copy-link
-
-Exploration
+## Exploration
 * Design pattern library
 * Design studio: 
-> * * https://miro.com/miroverse/category/miro-experts/design-studio-workshop/?social=copy-link
+* * https://miro.com/miroverse/category/miro-experts/design-studio-workshop/?social=copy-link
 * Prototyping
 * Storyboarding: 
 * * https://miro.com/templates/storyboard/
 * * https://miro.com/miroverse/category/ideation-and-brainstorming/the-product-storyboard/?social=copy-link
 * Wireframing: 
 * * https://miro.com/templates/wireframe-tool/
-
-Validation
+## Validation
 * Dot voting
 * Usability testing:
 * * https://miro.com/miroverse/category/research-and-design/usability-testing/?social=copy-link
 * Visual preference testing: https://www.nngroup.com/articles/microsoft-desirability-toolkit/
-
-Fundamentals
+## Fundamentals
 * Findings
 * Incentives
 * Planning
