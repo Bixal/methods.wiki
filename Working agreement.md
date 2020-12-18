@@ -1,5 +1,3 @@
-# Current content
-
 Sections:
 - Process
 - Team members
