@@ -9,7 +9,6 @@ Sections:
 - Definition of Done
 - Feedback
 - Project Management
-- Deployment
 - Iterating on the agreement
 
 # Process
@@ -89,10 +88,10 @@ Team members should keep their assigned issues up-to-date by adding comments and
 
 All work must be reviewed by another team member before being moved to Done.
 
-## Deployment
+## Deploying
 Depending on the nature of the issue, some issues may be deployed immediately. Others may be held and packaged into a release.
 
-## Iterating on this working agreement
+# Iterating on this working agreement
 This agreement will be reviewed between each cycle for potential revisions and enhancements.
 
 ---
