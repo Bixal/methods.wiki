@@ -11,9 +11,17 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 ### Exploration
 **Design Studio**
 * User Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
+
 **Prototyping**
 * Usability testing(https://bixal.github.io/validation/usability-testing/) 404 Error!
 * Cognitive walkthrough(https://bixal.github.io/observation/cognitive-walkthrough/) 404 Error!
+* Wireframing(https://bixal.github.io/methods/wireframing/)
+* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
+* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)
+
+**Storyboarding**
+* Scenarios(https://bixal.github.io/decide/user-scenarios/) 404 Error!
+
 ### Validation
 ### Fundamentals
 **Findings**
@@ -74,5 +82,11 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 ### Exploration
 **Design Studio**
 * 18F Example: [“User-centered design at 18F: a design studio for natural resource revenues”](https://18f.gsa.gov/2014/09/25/design-studio-onrr/)
+
+**Storyboarding**
+* Resource: [Tool: Communication Methods Supporting Design Processes](http://www.servicedesigntools.org/tools/13)
+* Resource: [“Storyboarding in the Software Design Process”](http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
+* Resource: [“The 8 Steps to Creating a Great Storyboard”](http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
+
 ### Validation
 ### Fundamentals
