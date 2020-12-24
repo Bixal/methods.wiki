@@ -49,7 +49,8 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
     
 **Visual Preference Testing**
 * [Style tiles](https://bixal.github.io/methods/validation/%7B%7B%20site.baseurl%20%7D%7D/decide/style-tiles/#style-tiles) 
-
+* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
+* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)   
 
 ## Fundamentals
 **Findings**
@@ -104,9 +105,6 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: [“Task Analysis: The Key UX Design Step Everyone Skips”](http://searchenginewatch.com/sew/how-to/2336547/task-analysis-the-key-ux-design-step-everyone-skips) by Larry Marine.
 * Resource: [Tool: Task Analysis](http://www.usability.gov/how-to-and-tools/methods/task-analysis.html) from Usability.gov  
     
-
-
-
 ## Interpretation
 ## Exploration
 **Design Studio**
@@ -128,8 +126,9 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: [Preference and Desirability Testing: Measuring Emotional Response to Guide Design](http://www.slideshare.net/pwdoncaster/preference-and-desirability-testing-measuring-emotional-response-to-guide-design) by Michael Hawley and Paul Doncaster
 
 
-     
-
-
-
 ## Fundamentals
+**Privacy**
+
+* 18F Example: [Doing Research at 18F](https://handbook.18f.gov/research-guidelines/)
+* 18F Example: [18F’s Before You Ship Guide: Privacy](https://before-you-ship.18f.gov/privacy/)
+* Resource: [National Strategy For Trusted Identities In Cyberspace — Appendix A: Fair Information Practice Principles (FIPPs)](https://cryptome.org/2014/11/nstic-fipps.pdf)
