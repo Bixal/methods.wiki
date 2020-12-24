@@ -6,8 +6,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 **Stakeholder and User Interviews**
 * Resource: [Interview Checklist](https://bixal.github.io/methods/interview-checklist/)
 
-## Observation
-## Interpretation
+
 ## Exploration
 **Design Studio**
 * User Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
@@ -25,6 +24,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 **Wireframing**
 * User Scenarios(https://bixal.github.io/decide/user-scenarios/) 404 Error!
 * Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
+
 
 ## Validation
 **Dot Voting**
@@ -52,12 +52,14 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
 * Privacy(https://bixal.github.io/methods/fundamentals/privacy/)   
 
+
 ## Fundamentals
 **Findings**
 * [Research Cycle Findings](https://bixal.github.io/methods/templates/Research%20Cycle%20Findings.docx) (word doc)
 
 **Planning**
 * [Research Cycle Plan](https://bixal.github.io/methods/templates/Research%20Cycle%20Plan.docx) (word doc)
+
 
 
 # External templates [External resources like websites or documents]
@@ -104,8 +106,8 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 **Task Flow Analysis**
 * Resource: [“Task Analysis: The Key UX Design Step Everyone Skips”](http://searchenginewatch.com/sew/how-to/2336547/task-analysis-the-key-ux-design-step-everyone-skips) by Larry Marine.
 * Resource: [Tool: Task Analysis](http://www.usability.gov/how-to-and-tools/methods/task-analysis.html) from Usability.gov  
-    
-## Interpretation
+
+
 ## Exploration
 **Design Studio**
 * 18F Example: [“User-centered design at 18F: a design studio for natural resource revenues”](https://18f.gsa.gov/2014/09/25/design-studio-onrr/)
@@ -114,6 +116,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: Tool: Communication Methods Supporting Design Processes(http://www.servicedesigntools.org/tools/13)
 * Resource: “Storyboarding in the Software Design Process”(http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
 * Resource: “The 8 Steps to Creating a Great Storyboard”(http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
+
 
 ## Validation
 **Usability Testing**
@@ -132,3 +135,5 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * 18F Example: [Doing Research at 18F](https://handbook.18f.gov/research-guidelines/)
 * 18F Example: [18F’s Before You Ship Guide: Privacy](https://before-you-ship.18f.gov/privacy/)
 * Resource: [National Strategy For Trusted Identities In Cyberspace — Appendix A: Fair Information Practice Principles (FIPPs)](https://cryptome.org/2014/11/nstic-fipps.pdf)
+* Resource: [The Privacy Act of 1974](https://www.justice.gov/opcl/overview-privacy-act-1974-2015-edition)
+* 18F Example: [18F's Privacy Act Notice for Design Research](https://www.gsa.gov/portal/content/162010)
