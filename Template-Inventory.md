@@ -38,7 +38,9 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Participant Agreement(https://bixal.github.io/methods/participant-agreement/)
 * Rolling Issues Log(https://bixal.github.io/methods/rolling-issues-log/)
 * Post Interview Debrief(https://bixal.github.io/methods/interview-debrief/)
-* Resource: Example Design Research Participant Agreement [English(https://bixal.github.io/methods/participant-agreement/)/Spanish(https://bixal.github.io/methods/participant-agreement-spanish/)]
+* Resource: Example Design Research Participant Agreement 
+English(https://bixal.github.io/methods/participant-agreement/)
+Spanish(https://bixal.github.io/methods/participant-agreement-spanish/)]
 * Resource: Interview checklist(https://bixal.github.io/methods/interview-checklist/)
 * Resource: Example usability test script(https://bixal.github.io/methods/usability-test-script/)
 * Resource: Rolling issues log(https://bixal.github.io/methods/rolling-issues-log/)
