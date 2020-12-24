@@ -39,7 +39,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * [Rolling Issues Log](https://bixal.github.io/methods/rolling-issues-log/)
 * [Post Interview Debrief](https://bixal.github.io/methods/interview-debrief/)
 * Resource: Example Design Research Participant Agreement 
-[English](https://bixal.github.io/methods/participant-agreement/)
+[English](https://bixal.github.io/methods/participant-agreement/) / 
 [Spanish](https://bixal.github.io/methods/participant-agreement-spanish/)
 * Resource: [Interview checklist](https://bixal.github.io/methods/interview-checklist/)
 * Resource: [Example usability test script](https://bixal.github.io/methods/usability-test-script/)
@@ -49,8 +49,8 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
     
 **Visual Preference Testing**
 * [Style tiles](https://bixal.github.io/methods/validation/%7B%7B%20site.baseurl%20%7D%7D/decide/style-tiles/#style-tiles) 
-* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
-* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)   
+* [Recruiting](https://bixal.github.io/methods/fundamentals/recruiting/)
+* [Privacy](https://bixal.github.io/methods/fundamentals/privacy/)   
 
 
 ## Fundamentals
