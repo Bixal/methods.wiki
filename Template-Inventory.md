@@ -2,13 +2,13 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 
 # Internal templates (documents or pages within site)
 
-### Awareness
+## Awareness
 **Stakeholder and User Interviews**
 * Resource: [Interview Checklist](https://bixal.github.io/methods/interview-checklist/)
 
-### Observation
-### Interpretation
-### Exploration
+## Observation
+## Interpretation
+## Exploration
 **Design Studio**
 * User Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
 
@@ -26,8 +26,8 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * User Scenarios(https://bixal.github.io/decide/user-scenarios/) 404 Error!
 * Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
 
-### Validation
-### Fundamentals
+## Validation
+## Fundamentals
 **Findings**
 * [Research Cycle Findings](https://bixal.github.io/methods/templates/Research%20Cycle%20Findings.docx) (word doc)
 
@@ -36,7 +36,8 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 
 
 # External templates (external resources like websites or documents)
-### Awareness
+
+## Awareness
 **Design Hypothesis**
 * Resource: [Article from Smashing Magazine](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/) on using design hypotheses in Lean UX
 
@@ -61,7 +62,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * 18F Resource: [“Build empathy with stakeholder interviews, part 2: Conversation”](https://18f.gsa.gov/2016/07/22/building-empathy-with-stakeholder-interviews-part-2-conversation/) by Andrew Maier
    
 
-### Observation
+## Observation
 **Card Sorting**
 * 18F Example: [Research plan including card sorting from 18F’s C2 project](https://github.com/18F/C2/wiki/Sprint-5:-Interaction-model-June-2016)
 
@@ -82,8 +83,8 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 
 
 
-### Interpretation
-### Exploration
+## Interpretation
+## Exploration
 **Design Studio**
 * 18F Example: [“User-centered design at 18F: a design studio for natural resource revenues”](https://18f.gsa.gov/2014/09/25/design-studio-onrr/)
 
@@ -92,5 +93,5 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: [“Storyboarding in the Software Design Process”](http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
 * Resource: [“The 8 Steps to Creating a Great Storyboard”](http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
 
-### Validation
-### Fundamentals
+## Validation
+## Fundamentals
