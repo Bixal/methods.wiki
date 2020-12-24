@@ -14,9 +14,9 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 **Prototyping**
 * Usability testing(https://bixal.github.io/validation/usability-testing/) 404 Error!
 * Cognitive walkthrough(https://bixal.github.io/observation/cognitive-walkthrough/) 404 Error!
-* Wireframing(https://bixal.github.io/methods/wireframing/)
-* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
-* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)
+* [Wireframing](https://bixal.github.io/methods/wireframing/)
+* [Recruiting](https://bixal.github.io/methods/fundamentals/recruiting/)
+* [Privacy](https://bixal.github.io/methods/fundamentals/privacy/)
 
 **Storyboarding**
 * Scenarios(https://bixal.github.io/decide/user-scenarios/) 404 Error!
@@ -28,24 +28,24 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 
 ## Validation
 **Dot Voting**
-* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
-* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)
+* [Recruiting](https://bixal.github.io/methods/fundamentals/recruiting/)
+* [Privacy](https://bixal.github.io/methods/fundamentals/privacy/)
 
 **Usability Testing**
-* Prototyping(https://bixal.github.io/methods/prototyping/)
-* Recruit(https://bixal.github.io/methods/recruiting/)
-* Usability Test Script(https://bixal.github.io/methods/usability-test-script/)
-* Participant Agreement(https://bixal.github.io/methods/participant-agreement/)
-* Rolling Issues Log(https://bixal.github.io/methods/rolling-issues-log/)
-* Post Interview Debrief(https://bixal.github.io/methods/interview-debrief/)
+* [Prototyping](https://bixal.github.io/methods/prototyping/)
+* [Recruit](https://bixal.github.io/methods/recruiting/)
+* [Usability Test Script](https://bixal.github.io/methods/usability-test-script/)
+* [Participant Agreement](https://bixal.github.io/methods/participant-agreement/)
+* [Rolling Issues Log](https://bixal.github.io/methods/rolling-issues-log/)
+* [Post Interview Debrief](https://bixal.github.io/methods/interview-debrief/)
 * Resource: Example Design Research Participant Agreement 
 [English](https://bixal.github.io/methods/participant-agreement/)
 [Spanish](https://bixal.github.io/methods/participant-agreement-spanish/)]
-* Resource: Interview checklist(https://bixal.github.io/methods/interview-checklist/)
-* Resource: Example usability test script(https://bixal.github.io/methods/usability-test-script/)
-* Resource: Rolling issues log(https://bixal.github.io/methods/rolling-issues-log/)
-* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
-* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)    
+* Resource: [Interview checklist](https://bixal.github.io/methods/interview-checklist/)
+* Resource: [Example usability test script](https://bixal.github.io/methods/usability-test-script/)
+* Resource: [Rolling issues log](https://bixal.github.io/methods/rolling-issues-log/)
+* [Recruiting](https://bixal.github.io/methods/fundamentals/recruiting/)
+* [Privacy](https://bixal.github.io/methods/fundamentals/privacy/)    
     
 **Visual Preference Testing**
 * [Style tiles](https://bixal.github.io/methods/validation/%7B%7B%20site.baseurl%20%7D%7D/decide/style-tiles/#style-tiles) 
