@@ -113,16 +113,16 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * 18F Example: [“User-centered design at 18F: a design studio for natural resource revenues”](https://18f.gsa.gov/2014/09/25/design-studio-onrr/)
 
 **Storyboarding**
-* Resource: Tool: Communication Methods Supporting Design Processes(http://www.servicedesigntools.org/tools/13)
-* Resource: “Storyboarding in the Software Design Process”(http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
-* Resource: “The 8 Steps to Creating a Great Storyboard”(http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
+* Resource: [Communication Methods Supporting Design Processes](http://www.servicedesigntools.org/tools/13)
+* Resource: [“Storyboarding in the Software Design Process”](http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
+* Resource: [“The 8 Steps to Creating a Great Storyboard”](http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
 
 
 ## Validation
 **Usability Testing**
-* 18F Example: Usability testing plans from 18F’s Extractive Industries Transparency Initiative project with Department of the Interior(https://github.com/18F/doi-extractives-data/tree/research/research)
-* 18F Example: Introduction to remote moderated usability testing, part 1: What and why(https://18f.gsa.gov/2018/11/14/introduction-to-remote-moderated-usability-testing-part-1/)
-* 18F Example: Introduction to remote moderated usability testing, part 2: How(https://18f.gsa.gov/2018/11/20/introduction-to-remote-moderated-usability-testing-part-2-how/)
+* 18F Example: [Usability testing plans from 18F’s Extractive Industries Transparency Initiative project with Department of the Interior](https://github.com/18F/doi-extractives-data/tree/research/research)
+* 18F Example: [Introduction to remote moderated usability testing, part 1: What and why](https://18f.gsa.gov/2018/11/14/introduction-to-remote-moderated-usability-testing-part-1/)
+* 18F Example: [Introduction to remote moderated usability testing, part 2: How](https://18f.gsa.gov/2018/11/20/introduction-to-remote-moderated-usability-testing-part-2-how/)
 
 **Visual Preference Testing**
 * Resource: [Rapid Desirability Testing: A Case Study](http://www.uxmatters.com/mt/archives/2010/02/rapid-desirability-testing-a-case-study.php) by Michael Hawley
