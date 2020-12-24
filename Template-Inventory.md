@@ -7,9 +7,13 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: [Interview Checklist](https://bixal.github.io/methods/interview-checklist/)
 
 ### Observation
-
 ### Interpretation
 ### Exploration
+**Design Studio**
+* User Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
+**Prototyping**
+* Usability testing(https://bixal.github.io/validation/usability-testing/) 404 Error!
+* Cognitive walkthrough(https://bixal.github.io/observation/cognitive-walkthrough/) 404 Error!
 ### Validation
 ### Fundamentals
 **Findings**
@@ -68,5 +72,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 
 ### Interpretation
 ### Exploration
+**Design Studio**
+* 18F Example: [“User-centered design at 18F: a design studio for natural resource revenues”](https://18f.gsa.gov/2014/09/25/design-studio-onrr/)
 ### Validation
 ### Fundamentals
