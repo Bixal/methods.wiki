@@ -44,9 +44,11 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Resource: Interview checklist(https://bixal.github.io/methods/interview-checklist/)
 * Resource: Example usability test script(https://bixal.github.io/methods/usability-test-script/)
 * Resource: Rolling issues log(https://bixal.github.io/methods/rolling-issues-log/)
+* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
+* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)    
     
-    
-    
+**Visual Preference Testing**
+* [Style tiles](https://bixal.github.io/methods/validation/%7B%7B%20site.baseurl%20%7D%7D/decide/style-tiles/#style-tiles) 
 
 
 ## Fundamentals
@@ -121,6 +123,9 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * 18F Example: Introduction to remote moderated usability testing, part 1: What and why(https://18f.gsa.gov/2018/11/14/introduction-to-remote-moderated-usability-testing-part-1/)
 * 18F Example: Introduction to remote moderated usability testing, part 2: How(https://18f.gsa.gov/2018/11/20/introduction-to-remote-moderated-usability-testing-part-2-how/)
 
+**Visual Preference Testing**
+* Resource: [Rapid Desirability Testing: A Case Study](http://www.uxmatters.com/mt/archives/2010/02/rapid-desirability-testing-a-case-study.php) by Michael Hawley
+* Resource: [Preference and Desirability Testing: Measuring Emotional Response to Guide Design](http://www.slideshare.net/pwdoncaster/preference-and-desirability-testing-measuring-emotional-response-to-guide-design) by Michael Hawley and Paul Doncaster
 
 
      
