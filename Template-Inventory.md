@@ -1,6 +1,6 @@
 A list of what templates we currently have referenced in the [Bixal Methodology](https://bixal.github.io/methods/) site.
 
-## Internal templates (documents or pages within site)
+# Internal templates (documents or pages within site)
 
 ### Awareness
 **Stakeholder and User Interviews**
@@ -22,6 +22,10 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 **Storyboarding**
 * Scenarios(https://bixal.github.io/decide/user-scenarios/) 404 Error!
 
+**Wireframing**
+* User Scenarios(https://bixal.github.io/decide/user-scenarios/) 404 Error!
+* Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
+
 ### Validation
 ### Fundamentals
 **Findings**
@@ -31,7 +35,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * [Research Cycle Plan](https://bixal.github.io/methods/templates/Research%20Cycle%20Plan.docx) (word doc)
 
 
-## External templates (external resources like websites or documents)
+# External templates (external resources like websites or documents)
 ### Awareness
 **Design Hypothesis**
 * Resource: [Article from Smashing Magazine](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/) on using design hypotheses in Lean UX
