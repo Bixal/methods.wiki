@@ -1,6 +1,6 @@
 A list of what templates we currently have referenced in the [Bixal Methodology](https://bixal.github.io/methods/) site.
 
-# Internal templates (documents or pages within site)
+# Internal templates [Documents or pages within site]
 
 ## Awareness
 **Stakeholder and User Interviews**
@@ -27,6 +27,26 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * Personas(https://bixal.github.io/methods/decide/personas/) 404 Error!
 
 ## Validation
+**Dot Voting**
+* Recruiting(https://bixal.github.io/methods/fundamentals/recruiting/)
+* Privacy(https://bixal.github.io/methods/fundamentals/privacy/)
+
+**Usability Testing**
+* Prototyping(https://bixal.github.io/methods/prototyping/)
+* Recruit(https://bixal.github.io/methods/recruiting/)
+* Usability Test Script(https://bixal.github.io/methods/usability-test-script/)
+* Participant Agreement(https://bixal.github.io/methods/participant-agreement/)
+* Rolling Issues Log(https://bixal.github.io/methods/rolling-issues-log/)
+* Post Interview Debrief(https://bixal.github.io/methods/interview-debrief/)
+* Resource: Example Design Research Participant Agreement (English(https://bixal.github.io/methods/participant-agreement/)/Spanish(https://bixal.github.io/methods/participant-agreement-spanish/)
+* Resource: Interview checklist(https://bixal.github.io/methods/interview-checklist/)
+* Resource: Example usability test script(https://bixal.github.io/methods/usability-test-script/)
+* Resource: Rolling issues log(https://bixal.github.io/methods/rolling-issues-log/)
+    
+    
+    
+
+
 ## Fundamentals
 **Findings**
 * [Research Cycle Findings](https://bixal.github.io/methods/templates/Research%20Cycle%20Findings.docx) (word doc)
@@ -35,7 +55,7 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * [Research Cycle Plan](https://bixal.github.io/methods/templates/Research%20Cycle%20Plan.docx) (word doc)
 
 
-# External templates (external resources like websites or documents)
+# External templates [External resources like websites or documents]
 
 ## Awareness
 **Design Hypothesis**
@@ -89,9 +109,20 @@ A list of what templates we currently have referenced in the [Bixal Methodology]
 * 18F Example: [“User-centered design at 18F: a design studio for natural resource revenues”](https://18f.gsa.gov/2014/09/25/design-studio-onrr/)
 
 **Storyboarding**
-* Resource: [Tool: Communication Methods Supporting Design Processes](http://www.servicedesigntools.org/tools/13)
-* Resource: [“Storyboarding in the Software Design Process”](http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
-* Resource: [“The 8 Steps to Creating a Great Storyboard”](http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
+* Resource: Tool: Communication Methods Supporting Design Processes(http://www.servicedesigntools.org/tools/13)
+* Resource: “Storyboarding in the Software Design Process”(http://uxmag.com/articles/storyboarding-in-the-software-design-process) by Ambrose Little 
+* Resource: “The 8 Steps to Creating a Great Storyboard”(http://www.fastcodesign.com/1672917/the-8-steps-to-creating-a-great-storyboard) by Jake Knapp
 
 ## Validation
+**Usability Testing**
+* 18F Example: Usability testing plans from 18F’s Extractive Industries Transparency Initiative project with Department of the Interior(https://github.com/18F/doi-extractives-data/tree/research/research)
+* 18F Example: Introduction to remote moderated usability testing, part 1: What and why(https://18f.gsa.gov/2018/11/14/introduction-to-remote-moderated-usability-testing-part-1/)
+* 18F Example: Introduction to remote moderated usability testing, part 2: How(https://18f.gsa.gov/2018/11/20/introduction-to-remote-moderated-usability-testing-part-2-how/)
+
+
+
+     
+
+
+
 ## Fundamentals
