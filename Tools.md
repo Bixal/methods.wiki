@@ -28,6 +28,7 @@ This list may not include every single tool, but probably covers about 90% of wh
 ## Exploring
 
 ### Tools we're trying out
+- Airtable (content and data)
 - GatherContent (content workflow)
 - Optimal Workshop Reframer (qualtitative data analysis)
 - Coggle (flows and diagrams)
