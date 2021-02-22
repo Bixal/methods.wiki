@@ -37,7 +37,7 @@ Sections:
 
 # Time
 - Client work takes priority, but team members should be able to spend about 10% of a work week on this project.
-- Billing for this project is captured under: `BIXAL.DESIGN TEAM`, `4. Corporate Design Projects (other than branding)`
+- Billing for this project is captured under: `BIXAL.DESIGN TEAM`, `1. Design Research and Training`
 
 # Definition of Done
 - Includes all user-facing content.
